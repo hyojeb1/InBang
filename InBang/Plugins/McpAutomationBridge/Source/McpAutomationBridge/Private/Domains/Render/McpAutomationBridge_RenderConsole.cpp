@@ -40,7 +40,7 @@ bool ReadBoundedNumberSetting(
 {
     OutSetting.bPresent = false;
     OutSetting.Value = 0.0;
-    if (!Settings.IsValid() || !Settings->Values.Contains(Field))
+    if (!Settings.IsValid() || !Settings->HasField(Field))
     {
         return true;
     }
